@@ -7,7 +7,7 @@ This is my personal portfolio website, where I showcase my skills, projects, edu
 I am Md. Mehedi Hasan, a Software Engineering student at Daffodil International University and an aspiring Full Stack Developer.
 
 ## Live Website
-https://mehediswe254.github.io/mehedi-dev-portfolio-code/
+https://mehediswe254.github.io/my-portfolio-website/
 
 ## Technologies Used
 - HTML5
@@ -52,4 +52,4 @@ Daffodil International University
 
 ## Contact
 - GitHub: https://github.com/mehediswe254
-- Portfolio: https://mehediswe254.github.io/mehedi-dev-portfolio-code/
+- Portfolio: https://mehediswe254.github.io/my-portfolio-website/
