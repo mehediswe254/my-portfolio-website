@@ -2272,3 +2272,179 @@ body.dark-mode .skill-item:hover {
     }
 
 }
+
+
+/* news section */
+
+/* =================================
+   LATEST NEWS SECTION
+================================= */
+
+#news {
+    padding: 80px 30px;
+    background: #F8F9FA;
+}
+
+.news-container {
+    max-width: 1140px;
+    margin: 0 auto;
+}
+
+.news-list {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    margin-top: 40px;
+}
+
+/* News Card */
+
+.news-card {
+    padding: 30px;
+    background: #FFFFFF;
+    border-radius: 15px;
+    border: 1px solid #E5E7EB;
+    border-left: 4px solid #FD6E0A;
+    transition: all 0.3s ease;
+}
+
+/* Blue Glow Hover Effect */
+
+.news-card:hover {
+    transform: translateY(-5px);
+    border-color: #4E9EFF;
+    box-shadow: 0 0 15px rgba(78, 158, 255, 0.3),
+                0 0 30px rgba(78, 158, 255, 0.15);
+}
+
+/* News Date */
+
+.news-date {
+    display: inline-block;
+    background: rgba(253, 110, 10, 0.10);
+    color: #FD6E0A;
+    padding: 8px 16px;
+    border-radius: 25px;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 18px;
+}
+
+/* News Heading */
+
+.news-card h3 {
+    font-size: 22px;
+    margin-bottom: 15px;
+    color: #222222;
+    transition: color 0.3s ease;
+}
+
+.news-card:hover h3 {
+    color: #FD6E0A;
+}
+
+/* News Description */
+
+.news-card p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #666666;
+}
+
+/* News Status */
+
+.news-status {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 6px 13px;
+    background: rgba(37, 99, 235, 0.10);
+    color: #2563EB;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* =================================
+   DARK MODE
+================================= */
+
+body.dark-mode #news {
+    background: #0F172A;
+}
+
+body.dark-mode .news-card {
+    background: #1E293B;
+    border-color: rgba(255, 255, 255, 0.05);
+    border-left: 4px solid #FD6E0A;
+}
+
+body.dark-mode .news-card h3 {
+    color: #F8FAFC;
+}
+
+body.dark-mode .news-card p {
+    color: #CBD5E1;
+}
+
+/* Dark Mode Hover */
+
+body.dark-mode .news-card:hover {
+    transform: translateY(-5px);
+    border-color: #4E9EFF;
+    box-shadow: 0 0 15px rgba(78, 158, 255, 0.3),
+                0 0 30px rgba(78, 158, 255, 0.15);
+}
+
+body.dark-mode .news-card:hover h3 {
+    color: #FD6E0A;
+}
+
+/* Dark Mode Date */
+
+body.dark-mode .news-date {
+    background: rgba(253, 110, 10, 0.15);
+    color: #FD6E0A;
+}
+
+/* Dark Mode Status */
+
+body.dark-mode .news-status {
+    background: rgba(37, 99, 235, 0.15);
+    color: #60A5FA;
+}
+
+/* =================================
+   MOBILE RESPONSIVE
+================================= */
+
+@media screen and (max-width: 768px) {
+
+    #news {
+        padding: 60px 15px;
+    }
+
+    .news-list {
+        gap: 20px;
+    }
+
+    .news-card {
+        padding: 25px;
+    }
+
+    .news-card h3 {
+        font-size: 19px;
+    }
+
+    .news-card p {
+        font-size: 14px;
+    }
+
+    .news-date {
+        font-size: 13px;
+    }
+
+    .news-status {
+        font-size: 12px;
+    }
+
+}
